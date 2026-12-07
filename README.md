@@ -5,6 +5,9 @@ Author: Dave Goel
 ## Paper (Version 1.01)
 
 - **Manuscript (36 pages, 4 figures):** [`short_1.01_4723a702.pdf`](short_1.01_4723a702.pdf)
+  - Zenodo (all versions): https://doi.org/10.5281/zenodo.24910679
+  - Zenodo (Version 1.01): https://doi.org/10.5281/zenodo.24910680
+  - Hexagon: https://hexagonmath.org/2612.00626
 - **Single-source LaTeX:** [`tex/ellipse_orders.tex`](tex/ellipse_orders.tex) (self-contained; compiles with standard `pdflatex` + `tikz`, no external figure files)
 - **Companion exact rational S-lemma certificates:** [`code/`](code/)
 
