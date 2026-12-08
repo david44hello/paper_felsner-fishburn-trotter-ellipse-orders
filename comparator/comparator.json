@@ -1,0 +1,35 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "EllipseOrders",
+  "theorem_names": [
+    "EllipseOrders.Paper.prop_1_2_collinear_3d",
+    "EllipseOrders.Paper.prop_7_1_grid_3_4",
+    "EllipseOrders.Paper.thm_7_2_grid_4_4",
+    "EllipseOrders.Paper.thm_7_2_grid_5_4",
+    "EllipseOrders.Paper.sec_8_trig_k_lower_bound",
+    "EllipseOrders.Paper.lem_2_1_dual_quartic_core",
+    "EllipseOrders.Paper.lem_2_1_support_diff_bounds",
+    "EllipseOrders.Paper.lem_2_2_curvature_inversion",
+    "EllipseOrders.Paper.lem_2_3_support_linearization",
+    "EllipseOrders.Paper.lem_2_4_deriv_val",
+    "EllipseOrders.Paper.product_ramsey_box",
+    "EllipseOrders.Paper.lem_2_5_ratio_ramsey",
+    "EllipseOrders.Paper.lem_2_6_lex_ramsey",
+    "EllipseOrders.Paper.lem_2_7_and_thm_2_8_root_dichotomy",
+    "EllipseOrders.Paper.lem_5_3_submult_forcing",
+    "EllipseOrders.Paper.lem_5_8_lambda_boost",
+    "EllipseOrders.Paper.lem_5_9_diag_axis",
+    "EllipseOrders.Paper.lem_5_10_angle_bound",
+    "EllipseOrders.Paper.lem_6_1_boost_area",
+    "EllipseOrders.Paper.thm_6_3_near_disk_reduction",
+    "EllipseOrders.Paper.thm_1_1_trig2_to_neardisk",
+    "EllipseOrders.Paper.cor_5_12_case_ii_refutation",
+    "EllipseOrders.Paper.thm_1_1_main"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

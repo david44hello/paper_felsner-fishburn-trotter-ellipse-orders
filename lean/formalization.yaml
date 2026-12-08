@@ -1,0 +1,247 @@
+version: v0.4
+project:
+  name: "The Felsner-Fishburn-Trotter (1999) conjecture is true: not all 4-dimensional posets are planar ellipse orders"
+  description: >-
+    The self-contained Mathlib-only Palomar challenge (lean/RegistryChallenge.lean, 263 lines,
+    module mode, pure term-mode definitions with zero tactic proof blocks and 9 deliberate sorry
+    placeholders as statement-side Comparator scaffolding, zero external hypotheses) directly
+    compares 9 flagship 100%-unconditional main theorems over R against lean/RegistrySolution.lean
+    in Lean 4 (v4.35.0) from Lean's three standard kernel axioms alone (propext, Classical.choice,
+    Quot.sound), with zero custom axioms, zero native_decide, and zero sorry anywhere in
+    lean/EllipseOrders/ or lean/RegistrySolution.lean:
+    (1) Theorem 1.1(1)-(3) (unconditional resolution of the Felsner-Fishburn-Trotter 1999
+    conjecture over R, ordered as three Lean conjuncts: (i) [Theorem 1.1(1)] existence of
+    M_0 >= 6 such that [M_0]^4 admits no planar ellipse inclusion embedding, fixing
+    d_max(E(R^2)) = 3 together with Proposition 1.2; (ii) [Theorem 1.1(3)] embeddability of
+    [m]^4 for every m <= 5, giving M_0 >= 6; and (iii) [Theorem 1.1(2)] existence of N_0 > 0
+    such that [N_0]^4 admits no arbitrary, even nonlinear or discontinuous, order-embedding
+    into (Trig_{<=2}(S^1), <=_pt));
+    (2) Proposition 1.2 (d = 3 collinear-axis planar ellipse universality for every finite poset
+    of order dimension <= 3 and every 3D grid [n]^3);
+    (3) Corollary 5.12 (unconditional refutation of Case II over R: existence of M_exp >= 2 such
+    that no 4D planar ellipse grid [M_exp]^4 satisfies uniform >= 2x area growth along the fourth
+    coordinate axis, proved via iterated real ultrapowers K = R^N/U and K* = K^N/U inside
+    lean/EllipseOrders/Proofs/);
+    (4) Theorem 6.3 (real-field reduction from any finite Case-II threshold M_exp >= 2 to the
+    failure of Case-I near-disk grids [N_A]^4 with d_H <= 10^-4);
+    (5) Theorem 1.1(2) perturbation reduction (every arbitrary order-embedding [N_0]^4 ->
+    (Trig_{<=2}(S^1), <=_pt) yields a near-disk planar ellipse embedding [N_0]^4 -> E(B^2_R) with
+    d_H <= eta for every eta > 0);
+    (6) Proposition 7.1 (closed-form rank-one quadratic family embedding [3]^4 and [2]^4 for
+    every 0 < eps <= 1/100);
+    (7) Theorem 7.2, Part 1 (existence of a planar ellipse embedding of [4]^4, certified by a
+    kernel-checked exact rational S-lemma certificate of 256 ellipses, 768 covering edges, and
+    12 critical witnesses);
+    (8) Theorem 7.2, Part 2 (existence of a planar ellipse embedding of [5]^4 and all [m]^4 for
+    m <= 5, giving M_0 >= 6, certified by a kernel-checked exact rational S-lemma certificate of
+    625 ellipses, 2,000 covering edges, and 16 critical witnesses); and
+    (9) Section 8 (linear (k + 1)-dimensional universality in (Trig_{<=k}(S^1), <=_pt) for every
+    k >= 1).
+    The companion library EllipseOrders.Paper.Statements and 23-target comparator under
+    comparator/ additionally prove and compare all 23 mapped claims (C01-C23) of the v1.01 paper
+    100% unconditionally over R, including exact dual quartics and SO^+(2,1) boost/shear
+    covariance (Lemma 2.1), null-basis curvature inversion (Lemma 2.2), scale-free support
+    linearization (Lemma 2.3), derivative-value bounds (Lemma 2.4), self-contained finite d-D
+    Product Ramsey (Graham-Rothschild 1971), multiplicative ratio Ramsey (Lemma 2.5),
+    lexicographic Ramsey (Lemma 2.6), root area-growth dichotomy (Lemma 2.7 & Theorem 2.8),
+    multi-axis geometric lemmas (Lemmas 5.3, 5.8-5.10), and real-field polarity transfer and
+    boost area (Lemma 6.1). The paper's parenthetical remark extending Theorem 1.1(1) from R to
+    arbitrary real closed fields K via Tarski-Seidenberg quantifier elimination is not formalized
+    in Lean (all iterated real ultrapowers used in Sections 3-5 are proved unconditionally inside
+    lean/EllipseOrders/Proofs/).
+  authors:
+  - Dave Goel
+  license: Apache-2.0
+  responsible_maintainers:
+  - Dave Goel
+classification:
+  arxiv:
+  - math.CO
+  - math.MG
+  - math.LO
+  msc2020:
+  - 06A07
+  - 52C10
+  - 05D10
+  - 52A10
+sources:
+- title: "The Felsner-Fishburn-Trotter (1999) Conjecture Is True: Not All 4-Dimensional Posets Are Planar Ellipse Orders"
+  authors:
+  - Dave Goel
+  id: 10.5281/zenodo.24910679
+  type: paper
+  location: https://doi.org/10.5281/zenodo.24910679
+  relationship: formalizes
+  note: Concept Zenodo DOI resolving to the formalized v1.01 release (version DOI 10.5281/zenodo.24910680, Hexagon https://hexagonmath.org/2612.00626 v1, 36 pp.; source repository https://github.com/david44hello/paper_felsner-fishburn-trotter-ellipse-orders).
+- title: "Finite three dimensional partial orders which are not sphere orders"
+  authors:
+  - Stefan Felsner
+  - Peter C. Fishburn
+  - William T. Trotter
+  id: 10.1016/S0012-365X(98)00314-8
+  type: paper
+  location: https://doi.org/10.1016/S0012-365X(98)00314-8
+  relationship: background
+  note: Establishes that not all finite 3-dimensional posets are sphere orders and poses the conjecture that not all finite 4-dimensional posets are planar ellipse orders, resolved over R by Theorem 1.1(1).
+- title: "Geometric Containment Orders: A Survey"
+  authors:
+  - Peter C. Fishburn
+  - William T. Trotter
+  id: 10.1023/A:1006110326269
+  type: paper
+  location: https://doi.org/10.1023/A:1006110326269
+  relationship: background
+  note: Survey of geometric containment orders including ellipse containment orders and the 4-dimensional open problem.
+- title: "Degrees of freedom versus dimension for containment orders"
+  authors:
+  - Noga Alon
+  - Edward R. Scheinerman
+  id: 10.1007/BF00143892
+  type: paper
+  location: https://doi.org/10.1007/BF00143892
+  relationship: background
+  note: Proves that an m-degree-of-freedom family of shapes fails to represent all (m + 1)-dimensional finite posets, establishing the prior upper bound d_max(E(R^2)) <= 5.
+- title: "Partially Ordered Sets"
+  authors:
+  - Ben Dushnik
+  - E. W. Miller
+  id: 10.2307/2371374
+  type: paper
+  location: https://doi.org/10.2307/2371374
+  relationship: background
+  note: Introduces poset order dimension as the minimum number of linear extensions intersecting to the partial order.
+- title: "Ramsey's theorem for n-parameter sets"
+  authors:
+  - Ronald L. Graham
+  - Bruce L. Rothschild
+  id: 10.1090/S0002-9947-1971-0284352-8
+  type: paper
+  location: https://doi.org/10.1090/S0002-9947-1971-0284352-8
+  relationship: independently-proves
+  note: Finite d-dimensional 2^d-box Product Ramsey theorem proved from scratch in companion library declaration EllipseOrders.Paper.product_ramsey_box (C11, used internally to prove Lemmas 2.5-2.7, Theorem 2.8, Corollary 5.12, and Theorem 1.1).
+status:
+  scope: >-
+    The self-contained Mathlib-only Palomar challenge (lean/RegistryChallenge.lean, 263 lines,
+    module mode, pure term-mode definitions with zero tactic proof blocks and 9 deliberate sorry
+    placeholders as statement-side Comparator scaffolding, namespace EllipseOrdersRegistry)
+    compares 9 flagship 100%-unconditional main theorems over R of the v1.01 paper
+    (Theorem 1.1(1)-(3), Proposition 1.2, Corollary 5.12, Theorem 6.3, Theorem 1.1(2) perturbation
+    reduction, Proposition 7.1, Theorem 7.2 Parts 1-2, and Section 8; zero external hypotheses)
+    directly against lean/RegistrySolution.lean in Lean 4.35.0 using only Lean's three standard
+    kernel axioms (propext, Classical.choice, Quot.sound), with zero custom axioms, zero
+    native_decide, and zero sorry anywhere in lean/EllipseOrders/ or lean/RegistrySolution.lean.
+    The companion library EllipseOrders.Paper.Statements and 23-target comparator under
+    comparator/ additionally prove and compare all 23 mapped claims (C01-C23) of the v1.01 paper
+    (Concept Zenodo DOI 10.5281/zenodo.24910679, version DOI 10.5281/zenodo.24910680, Hexagon
+    2612.00626v1, 36 pp.) 100% unconditionally over R with zero external Prop hypotheses.
+    Explicitly NOT formalized in Lean: (NF01) the parenthetical remark in Theorem 1.1(1)
+    transferring the result from R to arbitrary real closed fields K via Tarski-Seidenberg
+    quantifier elimination (not available in Mathlib v4.35.0; all iterated ultrapowers of R used
+    in Sections 3-5 are formalized unconditionally inside lean/EllipseOrders/Proofs/); and
+    (NC01) Open Problems 8.1-8.4 in Section 8, historical introduction, and bibliography.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: agent
+    tool_setup: >-
+      Under the author's direction, Google Gemini sessions authored the Lean 4 formalization,
+      proof modules, kernel-checked rational certificate verifiers, and audit scripts; a separate
+      Google Gemini session independently audited definitions and all 23 statements against the
+      paper before proving and ran cold builds, multi-kernel replay, and comparator verification.
+      Separate sessions with strictly partitioned authoring and verification roles were used
+      throughout (sharing the same public model family across authoring and independent review,
+      never the same session or authorship).
+fidelity:
+  divergences: >-
+    All 9 compared targets in RegistryChallenge.lean (and all 23 mapped declarations in
+    EllipseOrders.Paper.Statements) match the printed statements of v1.01 over R directly, with
+    two explicitly documented scope/representation notes:
+    (1) Theorem 1.1(1) is proved 100% unconditionally over R (matching the paper's main statement
+    for E(R^2)); the parenthetical transfer to arbitrary real closed fields K by Tarski-Seidenberg
+    quantifier elimination is not formalized (recorded as NF01 in CLAIM_MAP.tsv), while the
+    iterated real ultrapowers K = R^N/U and K* = K^N/U used internally in Sections 3-5 are built
+    directly via Mathlib's Filter.Germ over a non-principal Ultrafilter Nat inside
+    lean/EllipseOrders/Proofs/UltraField.lean (never exposed in the statement surface).
+    (2) In Proposition 1.2 (prop_1_2_collinear_3d), a finite poset of Dushnik-Miller order
+    dimension <= 3 is stated directly via three injective linear-extension rank maps
+    r_1, r_2, r_3 : alpha -> Nat satisfying x <= y <-> r_1 x <= r_1 y /\ r_2 x <= r_2 y /\
+    r_3 x <= r_3 y (equivalent for every finite poset to the intersection of three linear
+    extensions), and in Section 8 (sec_8_trig_k_lower_bound) via k + 1 rank maps
+    r : Fin (k + 1) -> alpha -> Nat (slightly stronger since injectivity is not required).
+    Representation details, Mathlib credits, and kernel-checked pure-Int Sylvester S-lemma
+    certificate verification for [4]^4 and [5]^4 (using kernel decide with zero native_decide)
+    are documented in lean/WHAT_TO_READ.md, lean/AUDIT_NOTES.md, and lean/PROOF_STEPS.tsv.
+review:
+  status: agent-reviewed
+  reviewers:
+  - Google Gemini
+  notes: >-
+    Independent verifier audited definitions and all 23 statements against v1.01 before proving
+    (zero statement/definition drift confirmed on final commit) and verified a cold checkout in
+    Lean 4.35.0: cold build from empty passed (3,324 jobs, 51 .olean files, 76,299 lines, 0 errors,
+    peak RSS 4.11 GiB); scripts/check.sh passed (23 distinct declarations across 23 mapped rows
+    plus 2 unmapped rows, AUDIT.md exact byte match, 0 forbidden tokens); independent 32-declaration
+    axiom probe (23 EllipseOrders.Paper.* + 9 EllipseOrdersRegistry.*) confirmed strictly
+    [propext, Classical.choice, Quot.sound]; whole-library scripts/kernel_replay.sh passed 7/7
+    independent acceptances in 52m59s on one 1,251,618,652-byte export (SHA-256 677f81dd...,
+    2,049 safe names, missing=0, 38,400 records; leanchecker olean replay 51 modules, leanchecker
+    --from-export, leanchecker-paranoid --from-export, lean4lean 38,397 decls, nanoda 40,023 decls,
+    con-leche --verified 38,400 decls, con-ron --verified 38,400 decls); sandboxed lake comparator
+    passed on both lean/comparator.json (9 flagship targets: standard 7m30s, external nanoda 0.4.32
+    20m38s, --paranoid 53m37s [lean4lean 37,865, nanoda, con-leche/con-ron 37,868], plus mutated
+    6 <= M_0 -> 7 <= M_0 negative control rejected exit 1) and comparator/comparator.json (23 full
+    paper targets: standard 9m06s, --paranoid 1h04m34s [lean4lean 37,921, nanoda, con-leche/con-ron
+    37,924], plus mutated negative control rejected exit 1).
+alignment:
+  namespace: EllipseOrdersRegistry
+  statements:
+  - source: "Theorem 1.1(1)-(3): Unconditional resolution of the Felsner-Fishburn-Trotter (1999) conjecture over R, sharpness M_0 >= 6, and nonlinear Trig_{<=2}(S^1) obstruction"
+    lean: EllipseOrdersRegistry.thm_1_1_main
+    module: RegistryChallenge
+    status: proved
+    note: "Proved 100% unconditionally over R (three Lean conjuncts): (i) [Theorem 1.1(1)] there exists M_0 >= 6 such that [M_0]^4 admits no planar ellipse inclusion embedding (fixing d_max(E(R^2)) = 3 together with Proposition 1.2); (ii) [Theorem 1.1(3)] every [m]^4 with m <= 5 embeds into planar ellipses (M_0 >= 6); (iii) [Theorem 1.1(2)] there exists N_0 > 0 such that [N_0]^4 admits no arbitrary (even nonlinear or discontinuous) order-embedding into (Trig_{<=2}(S^1), <=_pt)."
+  - source: "Proposition 1.2: Collinear-axis planar ellipse universality for d = 3"
+    lean: EllipseOrdersRegistry.prop_1_2_collinear_3d
+    module: RegistryChallenge
+    status: proved
+    note: "Proved 100% unconditionally: every finite poset of order dimension <= 3 (given by three injective linear-extension rank maps r_1, r_2, r_3 : alpha -> Nat) admits an inclusion representation by filled planar ellipses whose major axes lie on the x-axis; in particular every 3D grid [n]^3 embeds into collinear-axis planar ellipses."
+  - source: "Corollary 5.12: Unconditional refutation of Case II (uniform >= 2x exponential area growth along axis 4)"
+    lean: EllipseOrdersRegistry.cor_5_12_case_ii_refutation
+    module: RegistryChallenge
+    status: proved
+    note: "Proved 100% unconditionally over R via iterated real ultrapowers K = R^N/U and K* = K^N/U inside lean/EllipseOrders/Proofs/: there exists M_exp >= 2 such that no planar ellipse order E : [M_exp]^4 -> E(R^2) satisfies uniform >= 2x area growth along the fourth coordinate axis."
+  - source: "Theorem 6.3 (with Lemma 6.2): Real-field refutation of the near-disk regime (d_H <= 10^-4) from Case-II refutation"
+    lean: EllipseOrdersRegistry.thm_6_3_near_disk_reduction
+    module: RegistryChallenge
+    status: proved
+    note: "Proved 100% unconditionally over R: given any M_exp >= 2 with ¬ HasExpAreaGridEmbedding M_exp, there exists N_A > 0 such that no near-disk embedding [N_A]^4 -> E(B^2_R) with d_H <= 1/10000 exists."
+  - source: "Theorem 1.1(2) perturbation reduction: Trig_{<=2}(S^1) to near-disk planar ellipses"
+    lean: EllipseOrdersRegistry.thm_1_1_trig2_to_neardisk
+    module: RegistryChallenge
+    status: proved
+    note: "Proved 100% unconditionally over R: for every N_0 > 0 and eta > 0, any arbitrary (even nonlinear or discontinuous) order-embedding [N_0]^4 -> (Trig_{<=2}(S^1), <=_pt) yields a near-disk planar ellipse embedding [N_0]^4 -> E(B^2_R) with d_H <= eta."
+  - source: "Proposition 7.1: Closed-form planar ellipse embedding of [3]^4 (and [2]^4)"
+    lean: EllipseOrdersRegistry.prop_7_1_grid_3_4
+    module: RegistryChallenge
+    status: proved
+    note: "Proved 100% unconditionally over R: for every 0 < eps <= 1/100, the explicit rank-one quadratic family grid34Set eps embeds {0, 1, 2}^4 into (E(R^2), subset); in particular both [3]^4 and [2]^4 embed."
+  - source: "Theorem 7.2, Part 1: Planar ellipse embedding of [4]^4"
+    lean: EllipseOrdersRegistry.thm_7_2_grid_4_4
+    module: RegistryChallenge
+    status: proved
+    note: "Proved 100% unconditionally over R via a kernel-checked pure-Int Sylvester 3x3 S-lemma certificate (256 ellipses, 768 covering edges, 12 critical witnesses, zero native_decide): HasEllipseGridEmbedding 4 4."
+  - source: "Theorem 7.2, Part 2: Planar ellipse embedding of [5]^4 and M_0 >= 6"
+    lean: EllipseOrdersRegistry.thm_7_2_grid_5_4
+    module: RegistryChallenge
+    status: proved
+    note: "Proved 100% unconditionally over R via a kernel-checked pure-Int Sylvester 3x3 S-lemma certificate (625 ellipses, 2,000 covering edges, 16 critical witnesses, zero native_decide): HasEllipseGridEmbedding 4 5 and HasEllipseGridEmbedding 4 m for every m <= 5."
+  - source: "Section 8: Linear (k + 1)-dimensional universality in (Trig_{<=k}(S^1), <=_pt)"
+    lean: EllipseOrdersRegistry.sec_8_trig_k_lower_bound
+    module: RegistryChallenge
+    status: proved
+    note: "Proved 100% unconditionally over R: for every k >= 1, every finite poset represented by k + 1 rank maps r : Fin (k + 1) -> alpha -> Nat admits a pointwise order-embedding into (Trig_{<=k}(S^1), <=_pt); in particular for k = 2, every finite 3-dimensional poset embeds into (Trig_{<=2}(S^1), <=_pt)."

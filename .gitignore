@@ -1,8 +1,4 @@
-*.aux
-*.log
-*.out
-*.toc
-*.fls
-*.fdb_latexmk
+**/.lake/
+**/versions/
 __pycache__/
-.DS_Store
+out/
