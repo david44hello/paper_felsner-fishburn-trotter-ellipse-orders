@@ -30,13 +30,17 @@ project:
     (6) Proposition 7.1 (closed-form rank-one quadratic family embedding [3]^4 and [2]^4 for
     every 0 < eps <= 1/100);
     (7) Theorem 7.2, Part 1 (existence of a planar ellipse embedding of [4]^4, certified by a
-    kernel-checked exact rational S-lemma certificate of 256 ellipses, 768 covering edges, and
-    12 critical witnesses);
+    kernel-checked exact rational certificate of 256 ellipses with 768 Sylvester 3x3 S-lemma
+    covering-edge containment checks and 12 exact conic-sign checks at rational witnesses for
+    noncontainment, both via kernel decide);
     (8) Theorem 7.2, Part 2 (existence of a planar ellipse embedding of [5]^4 and all [m]^4 for
-    m <= 5, giving M_0 >= 6, certified by a kernel-checked exact rational S-lemma certificate of
-    625 ellipses, 2,000 covering edges, and 16 critical witnesses); and
-    (9) Section 8 (linear (k + 1)-dimensional universality in (Trig_{<=k}(S^1), <=_pt) for every
-    k >= 1).
+    m <= 5, giving M_0 >= 6, certified by a kernel-checked exact rational certificate of 625
+    ellipses with 2,000 Sylvester 3x3 S-lemma covering-edge containment checks and 16 exact
+    conic-sign checks at rational witnesses for noncontainment, both via kernel decide); and
+    (9) Section 8 (pointwise order-embedding (k + 1)-dimensional universality in
+    (Trig_{<=k}(S^1), <=_pt) for every k >= 1; the compared theorem states pointwise order
+    equivalence, while linearity of the embedding in the rank coordinates is a property of the
+    proof construction in Collinear3D.lean).
     The companion library EllipseOrders.Paper.Statements and 23-target comparator under
     comparator/ additionally prove and compare all 23 mapped claims (C01-C23) of the v1.01 paper
     100% unconditionally over R, including exact dual quartics and SO^+(2,1) boost/shear
@@ -165,17 +169,25 @@ fidelity:
     for E(R^2)); the parenthetical transfer to arbitrary real closed fields K by Tarski-Seidenberg
     quantifier elimination is not formalized (recorded as NF01 in CLAIM_MAP.tsv), while the
     iterated real ultrapowers K = R^N/U and K* = K^N/U used internally in Sections 3-5 are built
-    directly via Mathlib's Filter.Germ over a non-principal Ultrafilter Nat inside
-    lean/EllipseOrders/Proofs/UltraField.lean (never exposed in the statement surface).
+    inside lean/EllipseOrders/Proofs/UltraField.lean via the project's own dependent quotient by
+    eventual equality (UltraProd and UltraTree), with the non-principal ultrafilter defaultUltra
+    chosen using Mathlib's Ultrafilter.exists_le applied to Filter.atTop (never exposed in the
+    statement surface).
     (2) In Proposition 1.2 (prop_1_2_collinear_3d), a finite poset of Dushnik-Miller order
     dimension <= 3 is stated directly via three injective linear-extension rank maps
     r_1, r_2, r_3 : alpha -> Nat satisfying x <= y <-> r_1 x <= r_1 y /\ r_2 x <= r_2 y /\
     r_3 x <= r_3 y (equivalent for every finite poset to the intersection of three linear
     extensions), and in Section 8 (sec_8_trig_k_lower_bound) via k + 1 rank maps
     r : Fin (k + 1) -> alpha -> Nat (slightly stronger since injectivity is not required).
-    Representation details, Mathlib credits, and kernel-checked pure-Int Sylvester S-lemma
-    certificate verification for [4]^4 and [5]^4 (using kernel decide with zero native_decide)
-    are documented in lean/WHAT_TO_READ.md, lean/AUDIT_NOTES.md, and lean/PROOF_STEPS.tsv.
+    The compared Section 8 theorem states pointwise order-embedding universality (pointwise
+    order equivalence); linearity of the embedding map in the rank coordinates is a property of
+    the proof construction in EllipseOrders.Proofs.Collinear3D rather than an explicit clause in
+    the compared theorem type.
+    Representation details, Mathlib credits, and kernel-checked pure-Int certificates for [4]^4
+    and [5]^4 (Sylvester 3x3 S-lemma checks for covering-edge containment and exact conic sign
+    checks at rational witnesses for noncontainment / order reflection, both via kernel decide
+    with zero native_decide) are documented in lean/WHAT_TO_READ.md, lean/AUDIT_NOTES.md, and
+    lean/PROOF_STEPS.tsv.
 review:
   status: agent-reviewed
   reviewers:
@@ -234,14 +246,14 @@ alignment:
     lean: EllipseOrdersRegistry.thm_7_2_grid_4_4
     module: RegistryChallenge
     status: proved
-    note: "Proved 100% unconditionally over R via a kernel-checked pure-Int Sylvester 3x3 S-lemma certificate (256 ellipses, 768 covering edges, 12 critical witnesses, zero native_decide): HasEllipseGridEmbedding 4 4."
+    note: "Proved 100% unconditionally over R via a kernel-checked pure-Int certificate (256 ellipses: 768 Sylvester 3x3 S-lemma covering-edge containment checks + 12 exact conic-sign checks at rational witnesses for noncontainment, both via kernel decide with zero native_decide): HasEllipseGridEmbedding 4 4."
   - source: "Theorem 7.2, Part 2: Planar ellipse embedding of [5]^4 and M_0 >= 6"
     lean: EllipseOrdersRegistry.thm_7_2_grid_5_4
     module: RegistryChallenge
     status: proved
-    note: "Proved 100% unconditionally over R via a kernel-checked pure-Int Sylvester 3x3 S-lemma certificate (625 ellipses, 2,000 covering edges, 16 critical witnesses, zero native_decide): HasEllipseGridEmbedding 4 5 and HasEllipseGridEmbedding 4 m for every m <= 5."
-  - source: "Section 8: Linear (k + 1)-dimensional universality in (Trig_{<=k}(S^1), <=_pt)"
+    note: "Proved 100% unconditionally over R via a kernel-checked pure-Int certificate (625 ellipses: 2,000 Sylvester 3x3 S-lemma covering-edge containment checks + 16 exact conic-sign checks at rational witnesses for noncontainment, both via kernel decide with zero native_decide): HasEllipseGridEmbedding 4 5 and HasEllipseGridEmbedding 4 m for every m <= 5."
+  - source: "Section 8: Pointwise order-embedding (k + 1)-dimensional universality in (Trig_{<=k}(S^1), <=_pt)"
     lean: EllipseOrdersRegistry.sec_8_trig_k_lower_bound
     module: RegistryChallenge
     status: proved
-    note: "Proved 100% unconditionally over R: for every k >= 1, every finite poset represented by k + 1 rank maps r : Fin (k + 1) -> alpha -> Nat admits a pointwise order-embedding into (Trig_{<=k}(S^1), <=_pt); in particular for k = 2, every finite 3-dimensional poset embeds into (Trig_{<=2}(S^1), <=_pt)."
+    note: "Proved 100% unconditionally over R: for every k >= 1, every finite poset represented by k + 1 rank maps r : Fin (k + 1) -> alpha -> Nat admits a pointwise order-embedding into (Trig_{<=k}(S^1), <=_pt); in particular for k = 2, every finite 3-dimensional poset embeds into (Trig_{<=2}(S^1), <=_pt). Linearity of the witness map in the rank coordinates is a property of the proof construction in Collinear3D.lean rather than an explicit clause in the compared theorem type."

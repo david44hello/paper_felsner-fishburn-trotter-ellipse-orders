@@ -27,7 +27,7 @@ main theorems of *The Felsner--Fishburn--Trotter (1999) Conjecture Is True: Not 
 - `prop_7_1_grid_3_4` (Proposition 7.1: closed-form `[3]^4` and `[2]^4` planar ellipse embeddings)
 - `thm_7_2_grid_4_4` (Theorem 7.2, Part 1: `[4]^4` planar ellipse embedding)
 - `thm_7_2_grid_5_4` (Theorem 7.2, Part 2: `[5]^4` planar ellipse embedding and all `[m]^4` for `m ≤ 5`)
-- `sec_8_trig_k_lower_bound` (Section 8: linear `(k + 1)`-dimensional universality in `Trig_{≤ k}(S¹)`)
+- `sec_8_trig_k_lower_bound` (Section 8: pointwise order-embedding `(k + 1)`-D universality in `Trig_{≤ k}(S¹)`; linearity in rank coordinates is in the proof)
 
 This file is statement-side Comparator scaffolding containing 9 open proof stubs;
 the complete verified proofs live in `EllipseOrders/` and `RegistrySolution.lean`.
@@ -245,10 +245,10 @@ theorem thm_7_2_grid_5_4 :
     ∀ m : ℕ, m ≤ 5 → HasEllipseGridEmbedding 4 m := by
   sorry
 
-/-- Section 8 (Linear `(k + 1)`-Dimensional Universality in `Trig_{≤ k}(S¹)`):
+/-- Section 8 (Pointwise Order-Embedding `(k + 1)`-Dimensional Universality in `Trig_{≤ k}(S¹)`):
 for every `k ≥ 1`, every finite poset of order dimension `≤ k + 1` admits a pointwise
-order-embedding into `(Trig_{≤ k}(S¹), ≤_pt)`; in particular for `k = 2`, every finite
-3-dimensional poset embeds into `(Trig_{≤ 2}(S¹), ≤_pt)`. -/
+order-embedding into `(Trig_{≤ k}(S¹), ≤_pt)` (constructed linearly in the rank coordinates in
+`Collinear3D.lean`); in particular for `k = 2`, every finite 3-dimensional poset embeds. -/
 theorem sec_8_trig_k_lower_bound :
     (∀ (k : ℕ), 1 ≤ k →
       ∀ (α : Type) [Fintype α] [PartialOrder α] (r : Fin (k + 1) → α → ℕ),
