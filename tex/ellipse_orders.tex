@@ -57,17 +57,33 @@
 \setlength{\textfloatsep}{9pt plus 2pt minus 2pt}
 \setlength{\intextsep}{9pt plus 2pt minus 2pt}
 
-\title{The Felsner--Fishburn--Trotter (1999) Conjecture Is True:\\
+\title{\vspace{-34pt}The Felsner--Fishburn--Trotter (1999) Conjecture Is True:\\
 Not All $4$-Dimensional Posets Are Planar Ellipse Orders}
 \author{Dave Goel}
-\date{\small First version: December 6, 2026. This version: December 6, 2026.}
+\date{}
 
+\usepackage{xurl}
+\urlstyle{same}
 \begin{document}
 \maketitle
+\thispagestyle{empty}
+\enlargethispage{24pt}
+\vspace{-24pt}
+\begin{center}
+\small \href{https://doi.org/10.5281/zenodo.24910680}{First version: December 6, 2026.}\footnotemark[1]\quad This version: December 20, 2026.
+\end{center}
+\vspace{-8pt}
 
 \begin{abstract}
-We prove the Felsner--Fishburn--Trotter conjecture: not all finite $4$-dimensional partially ordered sets are planar ellipse containment orders. Equivalently, there exists a positive integer $M_0$ such that the $4$-dimensional grid $[M_0]^4$ admits no inclusion representation by filled ellipses in $\R^2$ \textup{(}or in $K^2$ over any real closed field $K$\textup{)}. Since every finite $3$-dimensional poset is a planar ellipse order, this fixes the universality threshold dimension of planar ellipse containment orders at $3$, two dimensions below the five-parameter Alon--Scheinerman bound of $5$. We also establish a $4$-dimensional finite-grid obstruction for arbitrary \textup{(}even nonlinear or discontinuous\textup{)} order-embeddings into the five-dimensional space of trigonometric polynomials of degree at most two on the circle ordered pointwise, and prove $M_0 \ge 6$ via a closed-form embedding of $[3]^4$ together with exact rational S-lemma certificates for $[4]^4$ and $[5]^4$.
+We prove the Felsner--Fishburn--Trotter conjecture: not all finite $4$-dimensional partially ordered sets are planar ellipse containment orders. Equivalently, there exists a positive integer $M_0$ such that the $4$-dimensional grid $[M_0]^4$ admits no inclusion representation by filled ellipses in $\R^2$ \textup{(}or in $K^2$ over any real closed field $K$\textup{)}. Since every finite $3$-dimensional poset is a planar ellipse order, this fixes the universality threshold dimension of planar ellipse containment orders at $3$, two dimensions below the five-parameter Alon--Scheinerman bound of $5$. We also establish a $4$-dimensional finite-grid obstruction for arbitrary \textup{(}even nonlinear or discontinuous\textup{)} order-embeddings into the five-dimensional space of trigonometric polynomials of degree at most two on the circle ordered pointwise, and prove $M_0 \ge 6$ via a closed-form embedding of $[3]^4$ together with exact rational S-lemma certificates for $[4]^4$ and $[5]^4$. The main results are verified in Lean.\footnotemark[2]
 \end{abstract}
+\footnotetext[1]{\raggedright Public chronology (all times UTC; \href{https://github.com/david44hello/paper_felsner-fishburn-trotter-ellipse-orders/tree/main/timestamps}{timestamp proofs} on GitHub):
+\begin{itemize}[leftmargin=1.05em,topsep=0.5pt,itemsep=0.2pt,parsep=0pt]\raggedright
+\item \textbf{2026-12-07, 00:40 UTC} --- v1.01 / first public release (dated December 6, 2026 ET; Zenodo / DataCite DOI): Registered \href{https://doi.org/10.5281/zenodo.24910680}{doi:10.5281/zenodo.24910680} (latest at \href{https://doi.org/10.5281/zenodo.24910679}{doi:10.5281/zenodo.24910679}); Hexagon \href{https://hexagonmath.org/2612.00626}{2612.00626}.
+\item \textbf{2026-12-20, 19:16 UTC} --- v2 (this version; Zenodo draft reserved; Lean~4 formalization at GitHub tag \texttt{v2.02}, mathematics unchanged): Zenodo \href{https://doi.org/10.5281/zenodo.25460808}{doi:10.5281/zenodo.25460808} and GitHub \url{https://github.com/david44hello/paper_felsner-fishburn-trotter-ellipse-orders/tree/v2}
+\end{itemize}}
+\footnotetext[2]{\raggedright The main results are verified in Lean 4 using only Lean's three standard axioms, checked with lake comparator using nanoda 0.4.32, and registered on Palomar at \url{https://palomar-registry.org/entry?id=PALOMAR-2026-12-10-000024&version=1} (both the standalone nanoda 0.4.32 check and Palomar registration cover the nine selected statements on tag \texttt{v2.02}). Lean source: \url{https://github.com/david44hello/paper_felsner-fishburn-trotter-ellipse-orders/tree/v2.02/lean} Details: Over the real plane $\mathbb{R}^2$, all 23 mapped declarations on tag \texttt{v2.02} are proved unconditionally from Lean's three standard axioms with zero custom axioms and were checked with lake comparator in standard and bundled paranoid modes; the nine selected statements checked with standalone nanoda 0.4.32 and registered on Palomar are Theorem~1.1, Proposition~1.2, Corollary~5.12, both near-disk reductions (Theorem~6.3 and the trigonometric-to-near-disk reduction), the finite-grid embeddings of Proposition~7.1 and Theorem~7.2 ($[3]^4$, $[4]^4$, and $[5]^4$), and the Section~8 order-embedding existence result. The parenthetical transfer to arbitrary real closed fields $K$ (invoking Tarski--Seidenberg) and open problems lie outside the Lean formalization.}
+\setcounter{footnote}{2}
 
 \section{Introduction}
 \label{sec:intro}
