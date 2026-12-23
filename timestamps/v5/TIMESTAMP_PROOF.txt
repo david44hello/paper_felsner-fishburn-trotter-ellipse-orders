@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-23 05:54:39 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: cde5867ff7867f0a84b729bdb5cfc1ecffc1d6a5fdb05bf4a9f640db2c0e9b79
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-23 05:54:38 UTC (signed by DigiCert, serial 0xBABBB867E952EAE649C8CFF21E47A961; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-23 05:54 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #981282 at 2026-12-23 07:00:14 UTC (block hash 000000000000000000007816d911c6c8fb749586ef63d600fa7c667bb5ede590; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 cde5867ff7867f0a84b729bdb5cfc1ecffc1d6a5fdb05bf4a9f640db2c0e9b79) at 2026-12-23 05:54:38 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): Goel_Felsner_Fishburn_Trotter_4D_Planar_Ellipse_Orders_v5.pdf.tsr certifies Goel_Felsner_Fishburn_Trotter_4D_Planar_Ellipse_Orders_v5.pdf (SHA-256 3822aa9b608de34e652f4b0e98da862b0226c72cfaa0537d4bcb178836702088) at 2026-12-23 05:54:38 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 cde5867ff7867f0a84b729bdb5cfc1ecffc1d6a5fdb05bf4a9f640db2c0e9b79) — Pending Bitcoin confirmation — submitted 2026-12-23 05:54 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): Goel_Felsner_Fishburn_Trotter_4D_Planar_Ellipse_Orders_v5.pdf.ots certifies Goel_Felsner_Fishburn_Trotter_4D_Planar_Ellipse_Orders_v5.pdf (SHA-256 3822aa9b608de34e652f4b0e98da862b0226c72cfaa0537d4bcb178836702088) — Pending Bitcoin confirmation — submitted 2026-12-23 05:54 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 cde5867ff7867f0a84b729bdb5cfc1ecffc1d6a5fdb05bf4a9f640db2c0e9b79) — Confirmed in Bitcoin block #981282 at 2026-12-23 07:00:14 UTC (block 000000000000000000007816d911c6c8fb749586ef63d600fa7c667bb5ede590).
+- OpenTimestamps (.ots): Goel_Felsner_Fishburn_Trotter_4D_Planar_Ellipse_Orders_v5.pdf.ots certifies Goel_Felsner_Fishburn_Trotter_4D_Planar_Ellipse_Orders_v5.pdf (SHA-256 3822aa9b608de34e652f4b0e98da862b0226c72cfaa0537d4bcb178836702088) — Confirmed in Bitcoin block #981282 at 2026-12-23 07:00:14 UTC (block 000000000000000000007816d911c6c8fb749586ef63d600fa7c667bb5ede590).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------
