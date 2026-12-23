@@ -1,14 +1,14 @@
 # The Felsner–Fishburn–Trotter (1999) Conjecture Is True: Not All 4-Dimensional Posets Are Planar Ellipse Orders
 
 **Author:** Dave Goel ([ORCID: 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))
-**Version:** v3
+**Version:** v4
 **Permanent record:** https://mathpreprints.org/QSCJE.GGLYB
-**Zenodo DOI (v3):** https://doi.org/10.5281/zenodo.25530944
+**Zenodo DOI (v3):** https://doi.org/10.5281/zenodo.25549535
 **Zenodo Concept DOI (all versions):** https://doi.org/10.5281/zenodo.24910679
 **Hexagon preprint:** https://hexagonmath.org/2612.00626
 **Timestamp proofs:** https://github.com/david44hello/paper_felsner-fishburn-trotter-ellipse-orders/tree/main/timestamps
 
-[Read the v3 paper](Goel_Felsner_Fishburn_Trotter_4D_Planar_Ellipse_Orders_v3.pdf) · [v3 LaTeX source](Goel_Felsner_Fishburn_Trotter_4D_Planar_Ellipse_Orders_v3.tex)
+[Read the v3 paper](Goel_Felsner_Fishburn_Trotter_4D_Planar_Ellipse_Orders_v4.pdf) · [v3 LaTeX source](Goel_Felsner_Fishburn_Trotter_4D_Planar_Ellipse_Orders_v4.tex)
 
 ## Abstract
 
