@@ -1,0 +1,21 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "theorem_names": [
+    "EllipseOrdersRegistry.thm_1_1_main",
+    "EllipseOrdersRegistry.prop_1_2_collinear_3d",
+    "EllipseOrdersRegistry.cor_5_12_case_ii_refutation",
+    "EllipseOrdersRegistry.thm_6_3_near_disk_reduction",
+    "EllipseOrdersRegistry.thm_1_1_trig2_to_neardisk",
+    "EllipseOrdersRegistry.prop_7_1_grid_3_4",
+    "EllipseOrdersRegistry.thm_7_2_grid_4_4",
+    "EllipseOrdersRegistry.thm_7_2_grid_5_4",
+    "EllipseOrdersRegistry.sec_8_trig_k_lower_bound"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
